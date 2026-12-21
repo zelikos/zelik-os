@@ -14,6 +14,7 @@ pacman -Syu --noconfirm \
   firewalld \
   fprintd \
   fwupd \
+  gcc \
   git \
   glibc-locales \
   gst-plugin-pipewire \
